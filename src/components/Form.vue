@@ -598,6 +598,11 @@ async function showNotice(message, type = 'success') {
           创建视图
         </el-button>
       </div>
+      <p class="list__support">
+        <span>技术支持</span>
+        <a href="mailto:support@qjartisan.com">support@qjartisan.com</a>
+        <span class="list__support-note">工作日 24 小时内回复</span>
+      </p>
       <p v-if="notice" class="list__notice" :class="`is-${notice.type}`">{{ notice.message }}</p>
     </section>
   </div>
@@ -874,6 +879,33 @@ async function showNotice(message, type = 'success') {
   height: 32px;
   border-radius: 8px;
   font-size: 13px;
+}
+
+.list__support {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #f2f3f5;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #8f959e;
+}
+
+.list__support > * {
+  white-space: nowrap;
+}
+
+.list__support a {
+  color: #3370ff;
+  text-decoration: none;
+}
+
+.list__support a:hover {
+  text-decoration: underline;
 }
 
 .list__notice {
